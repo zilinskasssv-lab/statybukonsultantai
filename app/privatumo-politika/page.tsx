@@ -16,7 +16,7 @@ export default function PrivatumoPolika() {
       <section style={{ background: '#F5F2ED', padding: '64px 32px', minHeight: '70vh' }}>
         <div style={{ maxWidth: '720px', margin: '0 auto' }}>
           <h1 style={{ fontSize: '32px', fontWeight: 600, color: '#1A1A1A', marginBottom: '8px' }}>Privatumo politika</h1>
-          <p style={{ fontSize: '13px', color: '#999', marginBottom: '40px' }}>Atnaujinta: 2025-01-01</p>
+          <p style={{ fontSize: '13px', color: '#999', marginBottom: '40px' }}>Atnaujinta: 2026-12-01</p>
 
           {[
             {
@@ -45,7 +45,7 @@ export default function PrivatumoPolika() {
             },
             {
               title: '7. Slapukai',
-              text: 'Ši svetainė nenaudoja rinkodaros ar stebėjimo slapukų. Techniniai slapukai, būtini svetainės veikimui, naudojami be atskiro sutikimo pagal BDAR 6 str. 1 d. f) punktą.'
+              text: 'Būtinieji techniniai slapukai ir lankomumo statistika be slapukų (Vercel Analytics) naudojami be atskiro sutikimo pagal BDAR 6 str. 1 d. f) punktą. Rinkodaros slapukai – Meta Pixel (Meta Platforms Ireland Ltd.) – įjungiami tik jums sutikus (BDAR 6 str. 1 d. a) punktas). Jie naudojami reklamos Facebook ir Instagram rezultatams matuoti ir reklamai rodyti asmenims, apsilankiusiems svetainėje. Meta duomenis gali perduoti už EEE ribų pagal standartines sutarčių sąlygas. Sutikimą galite bet kada atšaukti nuoroda „Slapukų nustatymai“ puslapio apačioje. Pirkimai vykdomi Payhip platformoje, kuri taip pat naudoja Meta Pixel pagal savo privatumo politiką.'
             },
             {
               title: '8. Kontaktai',

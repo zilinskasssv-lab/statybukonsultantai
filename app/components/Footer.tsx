@@ -1,3 +1,5 @@
+import CookieSettingsButton from './CookieSettingsButton'
+
 export default function Footer() {
   return (
     <footer style={{ background: '#152d22', padding: '32px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
@@ -15,6 +17,7 @@ export default function Footer() {
         ].map(item => (
           <a key={item.label} href={item.href} style={{ fontSize: '12px', color: 'rgba(255,255,255,0.5)', textDecoration: 'none' }}>{item.label}</a>
         ))}
+        <CookieSettingsButton />
       </div>
       <div style={{ fontSize: '12px', color: 'rgba(255,255,255,0.4)' }}>📘 Facebook</div>
     </footer>
