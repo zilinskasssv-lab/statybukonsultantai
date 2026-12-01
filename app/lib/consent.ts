@@ -8,7 +8,7 @@ export const CONSENT_CHANGE_EVENT = 'slapuku-sutikimas-pakeistas'
 export const CONSENT_OPEN_EVENT = 'slapuku-nustatymai-atidaryti'
 
 // Pixel ID nėra slaptas – jis matomas kiekvieno puslapio kode. Galima perrašyti per aplinkos kintamąjį.
-export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID ?? '918390437196371'
+export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID ?? '1869700543732090'
 
 type Fbq = ((...args: unknown[]) => void) & {
   callMethod?: (...args: unknown[]) => void
