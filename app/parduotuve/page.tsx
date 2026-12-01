@@ -74,23 +74,23 @@ export default function Parduotuve() {
 
           <div className="product-card" style={{ background: '#fff', border: '0.5px solid rgba(0,0,0,0.08)', borderRadius: '16px', overflow: 'hidden' }}>
             <div style={{ background: '#1a1a1a', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '32px' }}>
-              <img src="/knyga.png" alt="El. knyga: Kaip pasistatyti namą nuo A iki Z" style={{ width: '100%', maxWidth: '220px', height: 'auto', borderRadius: '4px', boxShadow: '0 8px 32px rgba(0,0,0,0.4)' }} />
+              <img src="/knyga-2026.png" alt="El. knyga „Kaip pasistatyti namą nuo A iki Z“, 2026 m. laida" style={{ width: '100%', maxWidth: '220px', height: 'auto', borderRadius: '4px', boxShadow: '0 8px 32px rgba(0,0,0,0.4)' }} />
             </div>
             <div style={{ padding: '32px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
               <div>
-                <div style={{ display: 'inline-block', background: 'rgba(28,58,47,0.08)', borderRadius: '20px', padding: '4px 14px', fontSize: '11px', color: '#1C3A2F', fontWeight: 500, marginBottom: '12px' }}>El. knyga · PDF</div>
+                <div style={{ display: 'inline-block', background: 'rgba(28,58,47,0.08)', borderRadius: '20px', padding: '4px 14px', fontSize: '11px', color: '#1C3A2F', fontWeight: 500, marginBottom: '12px' }}>El. knyga · PDF · 2026 m. laida</div>
                 <h2 style={{ fontSize: '20px', fontWeight: 700, color: '#1A1A1A', lineHeight: 1.3, marginBottom: '10px' }}>Kaip pasistatyti namą nuo A iki Z</h2>
                 <p style={{ fontSize: '13px', color: '#666', lineHeight: 1.7 }}>
-                  Išsamus vadovas kaip tinkamai organizuoti statybų projektą – nuo leidimų gavimo iki darbų priėmimo. Praktiniai patarimai iš 25 metų patirties statybų srityje.
+                  Praktinis vadovas individualaus namo statytojui: sklypas, projektavimas ir leidimai, statybos eiga etapais, pridavimas ir garantinis laikotarpis. 119 psl., 12 schemų ir mazgų brėžinių, 4 redaguojami dokumentų šablonai.
                 </p>
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '7px' }}>
                 {[
-                  'Leidimų gavimo procesas žingsnis po žingsnio',
-                  'Rangovo parinkimo kriterijai ir sutarčių sąlygos',
-                  'Kaip kontroliuoti statybos kokybę ir terminus',
-                  'Darbų priėmimo tvarka ir dokumentacija',
-                  '7 dažniausios klaidos ir kaip jų išvengti',
+                  'Statybos eiga etapais: ką tikrinti ir rekomenduojami kokybės kriterijai',
+                  'Rangovo pasirinkimas, sutartys ir darbų dokumentavimas',
+                  'Pridavimas: deklaracija, dokumentai, sandarumo testas',
+                  '25 dažniausios klaidos pagal etapus ir kaip jų išvengti',
+                  'Šablonai: rangos sutartis, darbų aktai, defektų žurnalas, grafikas',
                 ].map((f, i) => (
                   <div key={i} style={{ display: 'flex', gap: '8px', fontSize: '12px', color: '#444' }}>
                     <span style={{ color: '#1C3A2F', flexShrink: 0, fontWeight: 600 }}>✓</span>{f}
@@ -100,7 +100,7 @@ export default function Parduotuve() {
               <div style={{ borderTop: '0.5px solid rgba(0,0,0,0.08)', paddingTop: '16px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 'auto', flexWrap: 'wrap', gap: '12px' }}>
                 <div>
                   <div style={{ fontSize: '28px', fontWeight: 700, color: '#1C3A2F' }}>14.99 €</div>
-                  <div style={{ fontSize: '11px', color: '#999', marginTop: '2px' }}>Momentinis pristatymas el. paštu</div>
+                  <div style={{ fontSize: '11px', color: '#999', marginTop: '2px' }}>Atsisiuntimas iškart po apmokėjimo</div>
                 </div>
                 <ProductLink produktas="knyga" href="https://payhip.com/b/Kium5" target="_blank" rel="noopener noreferrer" style={{ background: '#E8A020', color: '#1C3A2F', padding: '12px 20px', borderRadius: '8px', fontSize: '13px', fontWeight: 600, textDecoration: 'none', display: 'inline-block' }}>
                   Įsigyti dabar →
