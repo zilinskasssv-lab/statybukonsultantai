@@ -99,7 +99,7 @@ export default function Parduotuve() {
               </div>
               <div style={{ borderTop: '0.5px solid rgba(0,0,0,0.08)', paddingTop: '16px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 'auto', flexWrap: 'wrap', gap: '12px' }}>
                 <div>
-                  <div style={{ fontSize: '28px', fontWeight: 700, color: '#1C3A2F' }}>14.99 €</div>
+                  <div style={{ fontSize: '28px', fontWeight: 700, color: '#1C3A2F' }}>19.99 €</div>
                   <div style={{ fontSize: '11px', color: '#999', marginTop: '2px' }}>Atsisiuntimas iškart po apmokėjimo</div>
                 </div>
                 <ProductLink produktas="knyga" href="https://payhip.com/b/Kium5" target="_blank" rel="noopener noreferrer" style={{ background: '#E8A020', color: '#1C3A2F', padding: '12px 20px', borderRadius: '8px', fontSize: '13px', fontWeight: 600, textDecoration: 'none', display: 'inline-block' }}>
